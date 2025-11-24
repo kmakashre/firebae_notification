@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "88274227162",
+    "project_id": "notification-57808",
+    "storage_bucket": "notification-57808.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88274227162:android:8ea0d2af09276874077ae3",
+        "android_client_info": {
+          "package_name": "com.devu.firebae_notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCITcZFgJ9UmV4-twWbGiNYzwPGM2r8yWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:88274227162:android:bc35fb1c53d0e80e077ae3",
+        "android_client_info": {
+          "package_name": "com.example.firebae_notification"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCITcZFgJ9UmV4-twWbGiNYzwPGM2r8yWA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
